@@ -1,0 +1,122 @@
+{
+  "event": {
+    "name": "hack26",
+    "slug": "hack26",
+    "repo": "hack26",
+    "topics": [
+      "solution-centre",
+      "hack26",
+      "python",
+      "azure",
+      "power-bi",
+      "github",
+      "hackathon",
+      "innovation",
+      "data",
+      "artificial-intelligence",
+      "prototyping",
+      "collaboration",
+      "challenge1",
+      "large-language-models",
+      "machine-learning",
+      "natural-language-processing",
+      "risk-management",
+      "tacit-knowledge",
+      "heuristics",
+      "project-risk"
+    ],
+    "technologies": [
+      "python",
+      "azure",
+      "power-bi",
+      "github",
+      "large-language-models",
+      "machine-learning",
+      "natural-language-processing",
+      "streamlit",
+      "reportlab",
+      "pandas",
+      "microsoft-excel",
+      "dataverse",
+      "power-apps",
+      "power-automate",
+      "copilot-studio",
+      "jupyter",
+      "google-gemini",
+      "openpyxl",
+      "fuzzywuzzy",
+      "json",
+      "microsoft-copilot",
+      "office-365",
+      "project-scheduling-tools",
+      "microsoft-office",
+      "primavera-p6",
+      "document-analysis",
+      "knowledge-bases",
+      "search",
+      "pdfplumber",
+      "sentence-transformers"
+    ]
+  },
+  "visibility": {
+    "event_repo": "public",
+    "team_repos": "public"
+  },
+  "repos": [
+    {
+      "type": "team",
+      "challenge_name": "Automated WBS AutoPlan: From Narrative to Project Schedule",
+      "challenge_description": "This challenge, presented by EDF, focuses on automating the creation of project schedules from unstructured scope documents and narratives. Teams explore how large language models and related AI techniques can read narrative project descriptions and generate consistent, structured Work Breakdown Structures (WBS) with activities, milestones, durations, and logical dependencies, reducing manual effort, improving consistency, and enabling earlier visibility of delivery risks within secure enterprise environments.",
+      "challenge_slug": "challenge2",
+      "team_name": "AutoPlan WBS Generator",
+      "team_slug": "a",
+      "name": "hack26-autoplan-wbs-generator",
+      "child_repo_path": "submissions/hack26-challenge2-a",
+      "url": "https://github.com/Projecting-Success-Solutions-Portal/hack26-autoplan-wbs-generator.git",
+      "description": "The team developed an automated Work Breakdown Structure generator that converts narrative project scope documents into structured, standardised schedules. Using defined activity standards and sample enterprise schedule data, the solution demonstrates how unstructured text can be transformed into consistent WBS elements with activities, durations, and dependencies suitable for downstream planning tools.",
+      "key_outcomes": "Reduced manual effort in creating initial WBS and schedules; improved consistency of activities and naming across projects; earlier visibility of schedule structure and delivery risks; faster transition from scope definition to executable plan.",
+      "important_files": [
+        {
+          "path": "2A Test Documents/Project Scope Example.docx",
+          "purpose": "Example narrative scope document used as input for automated WBS generation."
+        },
+        {
+          "path": "2A Test Documents/Standardised Activities.docx",
+          "purpose": "Defines standard activity rules and attributes required for consistent scheduling."
+        },
+        {
+          "path": "Data/Extra Schedule Data/DUKHAN HOUSING PROJECT PHASE IX 12th update.xer",
+          "purpose": "Real-world schedule data used to validate structure, logic, and activity patterns."
+        }
+      ],
+      "required_fields": {
+        "summary": "An automated approach to generating structured WBS and schedules directly from narrative scope documents.",
+        "problem": "Project schedules are slow and inconsistent to build when WBS structures are created manually from text.",
+        "approach": "Apply NLP techniques and standard activity rules to translate scope narratives into structured WBS and schedule data.",
+        "deliverables": "Automated WBS output, standardised activity definitions, and validated schedule structures aligned to enterprise tools."
+      },
+      "thumbnail_path": "Gemini_Generated_Image_d5shbpd5shbpd5sh.png",
+      "topics": [
+        "solution-centre",
+        "hack26",
+        "challenge2",
+        "natural-language-processing",
+        "project-scheduling-tools",
+        "microsoft-office",
+        "primavera-p6",
+        "project-scheduling",
+        "work-breakdown-structure",
+        "automation",
+        "project-controls",
+        "data-quality"
+      ],
+      "technologies": [
+        "natural-language-processing",
+        "project-scheduling-tools",
+        "microsoft-office",
+        "primavera-p6"
+      ],
+      "members": []
+    }
+  ]
+}
